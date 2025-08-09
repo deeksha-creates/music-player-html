@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<heml lang='en'>
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewprt" content="width=device-width, initial-scale=1.0">
+	<title>Music Player</title>
+	
+	<link rel="stylesheet" href="">
+	<link rel="stylesheet" href="styles.css">
+	
+</head>
+<body>
+<div class="background-image"></div>
+<div class="content">
+	<audio src="" id="audio"></audio>
+	
+	<div class="music-player">
+		<h1 class="music-name">song name</h1>
+		<p class="artist-name">artist</p>
+		<div class="disk"></div>
+		
+		<div class="song-slider">
+			<input type="range" value="0" class="seek-bar">
+			<span class="current-time">00:00</span>
+			<span class="music-time">00:00</span>
+		</div>
+		
+		<div class="controls">
+			<button class="btn prev-btn"><img src="assets/prev.png"></button>
+			<button class="play-btn pause">
+				<span></span>
+				<span></span>
+			</button>
+			<button class="btn next-btn"><img src="assets/next.png"></button>
+		</div>
+	</div>
+</div>	
+	<script src="data.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>
